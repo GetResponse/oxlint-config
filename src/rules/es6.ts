@@ -19,6 +19,7 @@ export default defineConfig({
             ignoreConstructors: true,
             avoidExplicitReturnArrows: true,
         }],
+        'prefer-arrow-callback': 'warn',
         'prefer-const': 'warn',
         'prefer-destructuring': [
             'warn',

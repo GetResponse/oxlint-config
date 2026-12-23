@@ -30,6 +30,7 @@ export default defineConfig({
             'typescript/no-require-imports': 'warn',
             'typescript/no-this-alias': 'warn',
             'typescript/no-unused-expressions': ['warn', { allowTernary: true }],
+            'no-undef': 'off',
             'no-unused-vars': 'off',
             'typescript/no-unused-vars': ['warn', { ignoreRestSiblings: true }],
             'typescript/no-use-before-define': [
@@ -61,6 +62,7 @@ export default defineConfig({
             'typescript/no-restricted-types': 'off',
             'typescript/consistent-type-assertions': ['warn', { assertionStyle: 'as' }],
             'typescript/no-for-in-array': 'error',
+            'no-implied-eval': 'off',
             'typescript/no-implied-eval': 'error',
             'typescript/no-inferrable-types': [
                 'warn',

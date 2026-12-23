@@ -3,7 +3,6 @@ import { defineConfig } from 'oxlint';
 export default defineConfig({
     jsPlugins: ['@stylistic/eslint-plugin'],
     rules: {
-        '@stylistic/array-bracket-spacing': 'warn',
         '@stylistic/block-spacing': 'warn',
         '@stylistic/comma-dangle': [
             'warn',
@@ -24,13 +23,14 @@ export default defineConfig({
         '@stylistic/eol-last': 'warn',
         '@stylistic/function-call-spacing': 'warn',
         'func-names': 'warn',
-        '@stylistic/function-call-argument-newline': ['warn', 'consistent'],
+        'func-name-matching': 'warn',
         'grouped-accessor-pairs': 'warn',
         '@stylistic/indent': ['warn', 4, { SwitchCase: 1 }],
         '@stylistic/jsx-quotes': ['warn', 'prefer-double'],
         '@stylistic/key-spacing': 'warn',
         '@stylistic/keyword-spacing': 'warn',
         '@stylistic/lines-between-class-members': ['warn', 'always', { exceptAfterSingleLine: true }],
+        '@stylistic/list-style': ['warn', { overrides: { CallExpression: 'off', NewExpression: 'off' } }],
         '@stylistic/max-len': ['warn', 140, 4],
         '@stylistic/newline-per-chained-call': ['warn', { ignoreChainWithDepth: 3 }],
         'no-array-constructor': 'error',
@@ -44,7 +44,7 @@ export default defineConfig({
         '@stylistic/no-trailing-spaces': 'warn',
         'no-unneeded-ternary': 'warn',
         '@stylistic/no-whitespace-before-property': 'warn',
-        '@stylistic/object-curly-spacing': ['warn', 'always'],
+        'one-var': ['warn', { var: 'always', let: 'never', const: 'never' }],
         '@stylistic/padded-blocks': ['warn', { blocks: 'never', classes: 'always', switches: 'never' }],
         '@stylistic/quote-props': ['warn', 'as-needed'],
         '@stylistic/quotes': ['warn', 'single', { avoidEscape: true }],

@@ -74,8 +74,8 @@
     "semver": "7.8.6"
   },
   "peerDependencies": {
-    "oxlint": "^1.75.0",
-    "oxlint-tsgolint": "^7.0.2001"
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2008"
   },
   "peerDependenciesMeta": {
     "oxlint-tsgolint": {
