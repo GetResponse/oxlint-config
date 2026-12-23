@@ -109,7 +109,6 @@ export default defineConfig({
         'react/jsx-no-duplicate-props': 'warn',
         'react/jsx-no-undef': 'error',
         'react/jsx-pascal-case': 'warn',
-        'react-js/jsx-props-no-multi-spaces': 'warn',
         'react-js/jsx-tag-spacing': [
             'warn',
             {
