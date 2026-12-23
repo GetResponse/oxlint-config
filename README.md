@@ -11,7 +11,7 @@ An opinionated [Oxlint](https://oxc.rs/docs/guide/usage/linter) ruleset targetin
 
 ## Requirements
 
-- Oxlint `^1.62.0`
+- Oxlint `^1.75.0`
 - Node `>=22.18` (or `^20.19`) — required by Oxlint's TypeScript config support
 
 ## Installation
