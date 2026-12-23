@@ -32,7 +32,7 @@
 <body>
 
 <section class="active-rules">
-    <h1>Active rules (308)</h1>
+    <h1>Active rules (309)</h1>
     <table>
         <colgroup>
             <col class="col-rule">
@@ -43,11 +43,6 @@
             <tr><th>Rule</th><th>Status</th><th>Configuration</th></tr>
         </thead>
         <tbody>
-    <tr>
-        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/array-bracket-spacing.html" target="_blank" rel="noopener">@stylistic/array-bracket-spacing</a> <span class="source">@stylistic</span></td>
-        <td class="status warn">warn</td>
-        <td><pre> - </pre></td>
-    </tr>
     <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/arrow-spacing.html" target="_blank" rel="noopener">@stylistic/arrow-spacing</a> <span class="source">@stylistic</span></td>
         <td class="status warn">warn</td>
@@ -102,13 +97,6 @@
         <td><pre> - </pre></td>
     </tr>
     <tr>
-        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/function-call-argument-newline.html" target="_blank" rel="noopener">@stylistic/function-call-argument-newline</a> <span class="source">@stylistic</span></td>
-        <td class="status warn">warn</td>
-        <td><pre>[
-  &quot;consistent&quot;
-]</pre></td>
-    </tr>
-    <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/function-call-spacing.html" target="_blank" rel="noopener">@stylistic/function-call-spacing</a> <span class="source">@stylistic</span></td>
         <td class="status warn">warn</td>
         <td><pre> - </pre></td>
@@ -147,6 +135,18 @@
   &quot;always&quot;,
   {
     &quot;exceptAfterSingleLine&quot;: true
+  }
+]</pre></td>
+    </tr>
+    <tr>
+        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/list-style.html" target="_blank" rel="noopener">@stylistic/list-style</a> <span class="source">@stylistic</span></td>
+        <td class="status warn">warn</td>
+        <td><pre>[
+  {
+    &quot;overrides&quot;: {
+      &quot;CallExpression&quot;: &quot;off&quot;,
+      &quot;NewExpression&quot;: &quot;off&quot;
+    }
   }
 ]</pre></td>
     </tr>
@@ -215,13 +215,6 @@
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/no-whitespace-before-property.html" target="_blank" rel="noopener">@stylistic/no-whitespace-before-property</a> <span class="source">@stylistic</span></td>
         <td class="status warn">warn</td>
         <td><pre> - </pre></td>
-    </tr>
-    <tr>
-        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/object-curly-spacing.html" target="_blank" rel="noopener">@stylistic/object-curly-spacing</a> <span class="source">@stylistic</span></td>
-        <td class="status warn">warn</td>
-        <td><pre>[
-  &quot;always&quot;
-]</pre></td>
     </tr>
     <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/@stylistic/padded-blocks.html" target="_blank" rel="noopener">@stylistic/padded-blocks</a> <span class="source">@stylistic</span></td>
@@ -343,6 +336,11 @@
     <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/for-direction.html" target="_blank" rel="noopener">for-direction</a> <span class="source">eslint</span></td>
         <td class="status error">error</td>
+        <td><pre> - </pre></td>
+    </tr>
+    <tr>
+        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/func-name-matching.html" target="_blank" rel="noopener">func-name-matching</a> <span class="source">eslint</span></td>
+        <td class="status warn">warn</td>
         <td><pre> - </pre></td>
     </tr>
     <tr>
@@ -1034,11 +1032,6 @@
         <td><pre> - </pre></td>
     </tr>
     <tr>
-        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-undef.html" target="_blank" rel="noopener">no-undef</a> <span class="source">eslint</span></td>
-        <td class="status warn">warn</td>
-        <td><pre> - </pre></td>
-    </tr>
-    <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unexpected-multiline.html" target="_blank" rel="noopener">no-unexpected-multiline</a> <span class="source">eslint</span></td>
         <td class="status warn">warn</td>
         <td><pre> - </pre></td>
@@ -1051,6 +1044,11 @@
     <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unreachable.html" target="_blank" rel="noopener">no-unreachable</a> <span class="source">eslint</span></td>
         <td class="status warn">warn</td>
+        <td><pre> - </pre></td>
+    </tr>
+    <tr>
+        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unreachable-loop.html" target="_blank" rel="noopener">no-unreachable-loop</a> <span class="source">eslint</span></td>
+        <td class="status error">error</td>
         <td><pre> - </pre></td>
     </tr>
     <tr>
@@ -1117,6 +1115,17 @@
     &quot;avoidQuotes&quot;: true,
     &quot;ignoreConstructors&quot;: true,
     &quot;avoidExplicitReturnArrows&quot;: true
+  }
+]</pre></td>
+    </tr>
+    <tr>
+        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/one-var.html" target="_blank" rel="noopener">one-var</a> <span class="source">eslint</span></td>
+        <td class="status warn">warn</td>
+        <td><pre>[
+  {
+    &quot;var&quot;: &quot;always&quot;,
+    &quot;let&quot;: &quot;never&quot;,
+    &quot;const&quot;: &quot;never&quot;
   }
 ]</pre></td>
     </tr>
@@ -1260,6 +1269,11 @@
         <td><pre> - </pre></td>
     </tr>
     <tr>
+        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/prefer-arrow-callback.html" target="_blank" rel="noopener">prefer-arrow-callback</a> <span class="source">eslint</span></td>
+        <td class="status warn">warn</td>
+        <td><pre> - </pre></td>
+    </tr>
+    <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/prefer-const.html" target="_blank" rel="noopener">prefer-const</a> <span class="source">eslint</span></td>
         <td class="status warn">warn</td>
         <td><pre> - </pre></td>
@@ -1278,6 +1292,11 @@
     </tr>
     <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/prefer-object-has-own.html" target="_blank" rel="noopener">prefer-object-has-own</a> <span class="source">eslint</span></td>
+        <td class="status warn">warn</td>
+        <td><pre> - </pre></td>
+    </tr>
+    <tr>
+        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/eslint/prefer-regex-literals.html" target="_blank" rel="noopener">prefer-regex-literals</a> <span class="source">eslint</span></td>
         <td class="status warn">warn</td>
         <td><pre> - </pre></td>
     </tr>
@@ -1354,11 +1373,6 @@
     ]
   }
 ]</pre></td>
-    </tr>
-    <tr>
-        <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/react-js/jsx-props-no-multi-spaces.html" target="_blank" rel="noopener">react-js/jsx-props-no-multi-spaces</a> <span class="source">react-js</span></td>
-        <td class="status warn">warn</td>
-        <td><pre> - </pre></td>
     </tr>
     <tr>
         <td><a class="name" href="https://oxc.rs/docs/guide/usage/linter/rules/react-js/jsx-tag-spacing.html" target="_blank" rel="noopener">react-js/jsx-tag-spacing</a> <span class="source">react-js</span></td>
